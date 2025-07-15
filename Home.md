@@ -42,7 +42,7 @@ Provides a list of Vessels
 
 > [`url_prefix`/api/ctd/vessels/get/all]
 
-Provides data specific to an individual Vessel
+Provides data specific to an individual Vessel such as designation and name
 
 > [`url_prefix`/api/ctd/vessels/get/endeavor]
 
@@ -50,7 +50,7 @@ Provides a list of Cruises
 
 > [`url_prefix`/api/ctd/cruises/get/all]
 
-Provides data specific to an individual Vessel
+Provides data specific to an individual Cruise such as Cruise name and associated Vessel name
 
 > [`url_prefix`/api/ctd/cruises/get/en608]
 
@@ -68,9 +68,9 @@ CTD bottle summary data provides a concise summary of when and where each bottle
 
 > [`url_prefix`/api/ctd/bottle_summary/en608]
 
-CTD profiles for each cast are available at URLs like:
+CTD profiles for each cast are available at URLs like, where 12 is the cast number:
 
-> [https://nes-lter-data.whoi.edu/api/ctd/en617/cast_12.csv](https://nes-lter-data.whoi.edu/api/ctd/en617/cast_12.csv)
+> [`url_prefix`/api/ctd/cast/get/en617/12]
 
 Please note that column headers for CTD bottle data and profiles are described in the SeaBird Data Processing Software Manual, Appendix VI: Output Variable Names, e.g., pp. 161 - 174 [at this link](https://drive.google.com/file/d/1xoKIx9YGnGYJffILWn078hu1BKL6pBpc/view?usp=sharing).
 
