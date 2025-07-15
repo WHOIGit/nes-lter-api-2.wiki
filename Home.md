@@ -64,6 +64,8 @@ CTD bottle data provides a list of niskins along with data from the CTD as it ha
 
 > [`url_prefix`/api/ctd/bottles/en608]
 
+Please note that column headers for CTD bottle data and profiles are described in the SeaBird Data Processing Software Manual, Appendix VI: Output Variable Names, e.g., pp. 161 - 174 [at this link](https://drive.google.com/file/d/1xoKIx9YGnGYJffILWn078hu1BKL6pBpc/view?usp=sharing).
+
 CTD bottle summary data provides a concise summary of when and where each bottle was fired. For example:
 
 > [`url_prefix`/api/ctd/bottle_summary/en608]
@@ -72,11 +74,9 @@ A list of CTD cast numbers for Cruise en617:
 
 > [`url_prefix`/api/ctd/casts/get/en617]
 
-CTD profiles for each cast are available at URLs like, where 12 is the cast number:
+CTD profiles for each cast for a specific Cruise are available at URLs like, where 12 is the cast number:
 
 > [`url_prefix`/api/ctd/cast/get/en617/12]
-
-Please note that column headers for CTD bottle data and profiles are described in the SeaBird Data Processing Software Manual, Appendix VI: Output Variable Names, e.g., pp. 161 - 174 [at this link](https://drive.google.com/file/d/1xoKIx9YGnGYJffILWn078hu1BKL6pBpc/view?usp=sharing).
 
 ### Underway URL pattern
 
