@@ -52,21 +52,21 @@ Provides a list of Cruises
 
 Provides data specific to an individual Vessel
 
-> [`url_prefix`/api/ctd/cruises/get/ar77]
+> [`url_prefix`/api/ctd/cruises/get/en608]
 
 ### CTD URLs
 
 CTD metadata provides a list of casts for a given cruise along with metadata about each cast (e.g., time, lat/lon, nearest station). For example:
 
-> [https://nes-lter-data.whoi.edu/api/ctd/en617/metadata.csv](https://nes-lter-data.whoi.edu/api/ctd/en617/metadata.csv)
+>[`url_prefix`/api/ctd/metadata/en608]
 
 CTD bottle data provides a list of niskins along with data from the CTD as it has been provided by the SeaBird CTD processing software. For example:
 
-> [https://nes-lter-data.whoi.edu/api/ctd/en608/bottles.csv](https://nes-lter-data.whoi.edu/api/ctd/en608/bottles.csv)
+> [`url_prefix`/api/ctd/bottles/en608]
 
 CTD bottle summary data provides a concise summary of when and where each bottle was fired. For example:
 
-> [https://nes-lter-data.whoi.edu/api/ctd/en627/bottle_summary.csv](https://nes-lter-data.whoi.edu/api/ctd/en627/bottle_summary.csv)
+> [`url_prefix`/api/ctd/bottle_summary/en608]
 
 CTD profiles for each cast are available at URLs like:
 
