@@ -96,9 +96,11 @@ Searches 1-minute Underway data and returns a list of cruises having Underway da
 
 Station metadata briefly describes each station along with pertinent information like lat/lon. Use the following URL pattern:
 
-> [https://nes-lter-data.whoi.edu/api/stations/en617.csv](https://nes-lter-data.whoi.edu/api/stations/en617.csv)
+> [`url_prefix`/api/stations/file]
 
-Station metadata is provided per-cruise because the stations may change from cruise to cruise.
+Add a Nearest Station using the following URL specifying the lat, lon, and timestamp:
+
+> [`url_prefix`/api/stations/add_nearest/41/-90/2025-07-15T19:09:41.338Z]
 
 ### Event log URLs
 
