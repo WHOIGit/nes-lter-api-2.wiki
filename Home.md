@@ -98,9 +98,10 @@ Station metadata briefly describes each station along with pertinent information
 
 > [`url_prefix`/api/stations/file]
 
-Add a Nearest Station using the following URL specifying the lat, lon, and timestamp:
+Add a Nearest Station using the following URL specifying the lat, lon, and timestamp
+This POST endpoint can only be called from your code and not the browser address bar.
 
-> [`url_prefix`/api/stations/add_nearest/41/-90/2025-07-15T19:09:41.338Z]
+> [`url_prefix`/api/stations/add_nearest]
 
 ### Event log URLs
 
@@ -108,7 +109,12 @@ Event logs are available per-cruise. The event logs are corrected to align with 
 
 For example:
 
-> [https://nes-lter-data.whoi.edu/api/events/en627.csv](https://nes-lter-data.whoi.edu/api/events/en627.csv)
+> [`url_prefix`/api/events/get/en627]
+
+Search the event log for a cruise containing one or more of the following: instrument, action, station, cast, comment.
+This POST endpoint can only be called from your code and not the browser address bar.
+
+> [`url_prefix`/api/events/filter/en627/]
 
 ### Nutrients, Chlorophyll, and HPLC URLs
 
