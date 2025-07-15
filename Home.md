@@ -82,7 +82,15 @@ CTD profiles for each cast for a specific Cruise are available at URLs like, whe
 
 Underway 1-minute data is provided per-cruise. Use a URL based on the following pattern:
 
-> [https://nes-lter-data.whoi.edu/api/underway/ar31a.csv](https://nes-lter-data.whoi.edu/api/underway/ar31a.csv)
+> [`url_prefix`/api/underway/get/ar31a]
+
+Returns column headers for the Underway 1-minute data above
+
+> [`url_prefix`/api/underway/get_column_headers/ar31a]
+
+Searches 1-minute Underway data and returns a list of cruises having Underway data between a start and end date 
+
+> [`url_prefix`/api/underway/find/{2021-10-07}/{2022-10-07}]
 
 ### Station metadata URL pattern
 
