@@ -68,6 +68,10 @@ CTD bottle summary data provides a concise summary of when and where each bottle
 
 > [`url_prefix`/api/ctd/bottle_summary/en608]
 
+A list of CTD cast numbers for Cruise en617:
+
+> [`url_prefix`/api/ctd/casts/get/en617]
+
 CTD profiles for each cast are available at URLs like, where 12 is the cast number:
 
 > [`url_prefix`/api/ctd/cast/get/en617/12]
