@@ -22,7 +22,7 @@ Several data types are currently provided per cruise:<br>
 
 In addition to fetching the data directly into your code, you can access the URL with your browser and download the data. The downloaded file will have a filename that distinguishes it from other similar files.
 
-There are NinjaAPI interactive API documents which contains all the working URLs that can be run from your browser. To access the interactive API docs, type `url_prefix`/api/docs# in your browser.
+There are NinjaAPI interactive API documents which contains all the working URLs that can be run from your browser. To access the interactive API docs, type `url_prefix`/api/docs# in your browser address bar.
 
 When you request data from a URL, there are two reasons why you might get a 404 "not found" response. One is if your URL is not correctly formatted according to the REST URL syntax; the other is that the requested data are not available.
 
@@ -30,11 +30,21 @@ You can view the README for each data type to learn more about what data are ava
 
 ## URL syntax
 
-URLs begin with a standard URL prefix followed by a data type indicator followed by the cruise ID followed by parameters including a final filename. For example, to fetch CTD cast 8 from en608, use the following URL:
+URLs begin with a standard URL prefix followed by a data type indicator followed by the cruise ID followed by the cast number. For example, to fetch CTD cast 8 from en608, use the following URL:
 
-> [https://nes-lter-data.whoi.edu/api/ctd/en608/cast_8.csv](https://nes-lter-data.whoi.edu/api/ctd/en608/cast_8.csv)
+> [`url_prefix`/api/ctd/cast/get/en608/8]
 
 Example URLs for all data types are given below.
+
+### Vessel and Cruise URLs
+
+Provides a list of Vessels
+
+> [`url_prefix`/api/ctd/vessels/get/all]
+
+Provides data specific to an individual Vessel
+
+> [`url_prefix`/api/ctd/vessels/get/Endeavor]
 
 ### CTD URLs
 
