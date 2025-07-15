@@ -44,7 +44,15 @@ Provides a list of Vessels
 
 Provides data specific to an individual Vessel
 
-> [`url_prefix`/api/ctd/vessels/get/Endeavor]
+> [`url_prefix`/api/ctd/vessels/get/endeavor]
+
+Provides a list of Cruises
+
+> [`url_prefix`/api/ctd/cruises/get/all]
+
+Provides data specific to an individual Vessel
+
+> [`url_prefix`/api/ctd/cruises/get/ar77]
 
 ### CTD URLs
 
