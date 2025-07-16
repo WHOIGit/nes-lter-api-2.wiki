@@ -30,7 +30,7 @@ You can view the README for each data type to learn more about what data are ava
 
 ## URL syntax
 
-URLs begin with a standard URL prefix followed by a data type indicator followed by the cruise ID followed by the cast number. For example, to fetch CTD cast 8 from en608, use the following URL:
+URLs begin with a standard URL prefix followed by a data type indicator followed by the cruise ID followed by the cast number (/api/ctd/cast/get/{cruise_name}/{cast_number}). For example, to fetch CTD cast 8 from en608, use the following URL:
 
 > [`url_prefix`/api/ctd/cast/get/en608/8]
 
@@ -50,51 +50,51 @@ Provides a list of Cruises
 
 > [`url_prefix`/api/ctd/cruises/get/all]
 
-Provides data specific to an individual Cruise such as Cruise name and associated Vessel name
+Provides data specific to an individual Cruise such as Cruise name, Vessel name and Cruise start and end dates.
 
 > [`url_prefix`/api/ctd/cruises/get/en608]
 
 ### CTD URLs
 
-CTD metadata provides a list of casts for a given cruise along with metadata about each cast (e.g., time, lat/lon, nearest station). For example:
+CTD metadata provides a list of casts for a given cruise along with metadata about each cast (e.g., time, lat/lon, nearest station)(/api/ctd/metadata/{cruise_name}). For example:
 
 >[`url_prefix`/api/ctd/metadata/en608]
 
-CTD bottle data provides a list of niskins along with data from the CTD as it has been provided by the SeaBird CTD processing software. For example:
+CTD bottle data provides a list of niskins along with data from the CTD as it has been provided by the SeaBird CTD processing software (/api/ctd/bottles/{cruise_name}). For example:
 
 > [`url_prefix`/api/ctd/bottles/en608]
 
 Please note that column headers for CTD bottle data and profiles are described in the SeaBird Data Processing Software Manual, Appendix VI: Output Variable Names, e.g., pp. 161 - 174 [at this link](https://drive.google.com/file/d/1xoKIx9YGnGYJffILWn078hu1BKL6pBpc/view?usp=sharing).
 
-CTD bottle summary data provides a concise summary of when and where each bottle was fired. For example:
+CTD bottle summary data provides a concise summary of when and where each bottle was fired (/api/ctd/bottle_summary/{cruise_name}). For example:
 
 > [`url_prefix`/api/ctd/bottle_summary/en608]
 
-A list of CTD cast numbers for Cruise en617:
+A list of CTD cast numbers for Cruise en617 (/api/ctd/casts/get/{cruise_name}):
 
 > [`url_prefix`/api/ctd/casts/get/en617]
 
-CTD profiles for each cast for a specific Cruise are available at URLs like, where 12 is the cast number:
+CTD profiles for each cast for a specific Cruise are available(/api/ctd/niskins/get/all/{cruise_name}/{cast_number}):
 
 > [`url_prefix`/api/ctd/cast/get/en617/12]
 
 ### Underway URL pattern
 
-Underway 1-minute data is provided per-cruise. Use a URL based on the following pattern:
+Underway 1-minute data is provided per-cruise (/api/underway/get/{cruise_name}):
 
 > [`url_prefix`/api/underway/get/ar31a]
 
-Returns column headers for the Underway 1-minute data above
+Returns column headers for the Underway 1-minute data above (/api/underway/get_column_headers/{cruise_name})
 
 > [`url_prefix`/api/underway/get_column_headers/ar31a]
 
-Searches 1-minute Underway data and returns a list of cruises having Underway data between a start and end date 
+Searches 1-minute Underway data and returns a list of cruises having Underway data between a start and end date (/api/underway/find/{start_timestamp}/{end_timestamp})
 
 > [`url_prefix`/api/underway/find/{2021-10-07}/{2022-10-07}]
 
 ### Station metadata URL pattern
 
-Station metadata briefly describes each station along with pertinent information like lat/lon. Use the following URL pattern:
+Station metadata briefly describes each station along with pertinent information like lat/lon. Use the following URL pattern (/api/stations/file):
 
 > [`url_prefix`/api/stations/file]
 
@@ -105,7 +105,7 @@ This POST endpoint can only be called from your code and not the browser address
 
 ### Event log URLs
 
-Event logs are available per-cruise. The event logs are corrected to align with the other products, including correction of timestamps and positions.
+Event logs are available per-cruise. The event logs are corrected to align with the other products, including correction of timestamps and positions (/api/events/get/{cruise_name}).
 
 For example:
 
@@ -116,19 +116,23 @@ This POST endpoint can only be called from your code and not the browser address
 
 > [`url_prefix`/api/events/filter/en627/]
 
+Get a history of manual changes made to the event log (/api/events/history/{cruise_name}):
+
+> [`url_prefix`/api/events/history/en627/]
+
 ### Nutrients, Chlorophyll, and HPLC URLs
 
 Nutrients, Cholorphyll, and HPLC data is available per cruise. Nutrient and Cholorphyll data is available for all cruises.
 
 For example:
 
-> [`url_prefix`/api/nut/en644.csv]
-> [`url_prefix`/api/nut/all]
+> [`url_prefix`/api/nut/en644.csv]    (/api/nut/{cruise_name})
+> [`url_prefix`/api/nut/all]          (/api/nut/all)
 
-> [`url_prefix`/api/chl/en644.csv]
-> [`url_prefix`/api/chl/all]
+> [`url_prefix`/api/chl/en644.csv]    (/api/chl/{cruise_name})
+> [`url_prefix`/api/chl/all]          (/api/chl/all)
 
-> [`url_prefix`/api/hplc/en617.csv]
+> [`url_prefix`/api/hplc/en617.csv]   (/api/hplc/{cruise_name})
 
 ## Code snippets
 
