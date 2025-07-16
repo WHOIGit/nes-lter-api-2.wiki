@@ -118,25 +118,17 @@ This POST endpoint can only be called from your code and not the browser address
 
 ### Nutrients, Chlorophyll, and HPLC URLs
 
-Use the pattern as above for underway/stations/events, but replace with nut, chl, or hplc.
+Nutrients, Cholorphyll, and HPLC data is available per cruise. Nutrient and Cholorphyll data is available for all cruises.
 
 For example:
 
-> [https://nes-lter-data.whoi.edu/api/nut/en644.csv](https://nes-lter-data.whoi.edu/api/nut/en644.csv)
+> [`url_prefix`/api/nut/en644.csv]
+> [`url_prefix`/api/nut/all]
 
-> [https://nes-lter-data.whoi.edu/api/chl/en644.csv](https://nes-lter-data.whoi.edu/api/chl/en644.csv)
+> [`url_prefix`/api/chl/en644.csv]
+> [`url_prefix`/api/chl/all]
 
-> [https://nes-lter-data.whoi.edu/api/hplc/en617.csv](https://nes-lter-data.whoi.edu/api/hplc/en617.csv)
-
-### README URL patterns
-
-In general, to view the README, simply type /README at the end of your URL pattern ([link to code with the complete set of README URL patterns](https://github.com/WHOIGit/nes-lter-ims/blob/79b434285fcf34645adc3165781d3bf56ea3c733/nlweb/api/urls.py#L7)).
-
-For example:
-
-> [https://nes-lter-data.whoi.edu/api/ctd/en617/README](https://nes-lter-data.whoi.edu/api/ctd/en617/README)
-
-> [https://nes-lter-data.whoi.edu/api/nut/README](https://nes-lter-data.whoi.edu/api/nut/README)
+> [`url_prefix`/api/hplc/en617.csv]
 
 ## Code snippets
 
