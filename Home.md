@@ -143,7 +143,7 @@ To read data from one of these URLs from MATLAB, use the following two lines of 
 ```matlab
 myreadtable = @(filename)readtable(filename,'Delimiter',',');
 options = weboptions('ContentType', 'table', 'Timeout', 30,'ContentReader',myreadtable);
-mytable = webread('https://nes-lter-data.whoi.edu/api/ctd/en608/cast_7.csv', options);
+mytable = webread(`url_prefix`/api/ctd/cast/get/en608/7', options);
 ```
 
 The result is a MATLAB [table](https://www.mathworks.com/help/matlab/tables.html).
@@ -157,7 +157,7 @@ Use [Pandas](https://pandas.pydata.org/) [`read_csv`](https://pandas.pydata.org/
 ```python
 import pandas as pd
 
-pd.read_csv('https://nes-lter-data.whoi.edu/api/ctd/en608/cast_7.csv')
+pd.read_csv(`url_prefix`api/ctd/cast/get/en608/7')
 ```
 
 ### R
@@ -165,7 +165,7 @@ pd.read_csv('https://nes-lter-data.whoi.edu/api/ctd/en608/cast_7.csv')
 In R, use `read.csv`:
 
 ```R
-read.csv('https://nes-lter-data.whoi.edu/api/ctd/en608/cast_7.csv')
+read.csv(`url_prefix`/api/ctd/cast/get/en608/7')
 ```
 
 ### Julia
@@ -177,7 +177,7 @@ using HTTP
 using CSV
 using DataFrames
 
-DataFrame!(CSV.File(HTTP.get('https://nes-lter-data.whoi.edu/api/ctd/en608/cast_7.csv').body))
+DataFrame!(CSV.File(HTTP.get(`url_prefix`/api/ctd/cast/get/en608/7').body))
 ```
 
 ## Parsing dates and times
@@ -229,8 +229,8 @@ REST endpoints respond with JSON if no extension is specified or if the extensio
 
 Some JSON-only endpoints are/will be included. For example this endpoint returns a list of CTD cast numbers for en608:
 
-> [https://nes-lter-data.whoi.edu/api/ctd/en608/casts](https://nes-lter-data.whoi.edu/api/ctd/en608/casts)
+> [`url_prefix`/api/ctd/casts/get/en608]
 
 And this endpoint returns a list of cruises:
 
-> [https://nes-lter-data.whoi.edu/api/cruises](https://nes-lter-data.whoi.edu/api/cruises)
+> [`url_prefix`/api/ctd/cruises/get/en608]
