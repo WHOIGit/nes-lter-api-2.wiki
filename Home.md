@@ -42,7 +42,7 @@ Provides a list of Vessels
 
 > [`url_prefix`/api/ctd/vessels/get/all]
 
-Provides data specific to an individual Vessel such as designation and name
+Provides data specific to an individual Vessel such as designation and name (/api/ctd/vessels/get/{vessel_name}):
 
 > [`url_prefix`/api/ctd/vessels/get/endeavor]
 
@@ -50,7 +50,7 @@ Provides a list of Cruises
 
 > [`url_prefix`/api/ctd/cruises/get/all]
 
-Provides data specific to an individual Cruise such as Cruise name, Vessel name and Cruise start and end dates.
+Provides data specific to an individual Cruise such as Cruise name, Vessel name and Cruise start and end dates (/api/ctd/cruises/get/{cruise_name}).
 
 > [`url_prefix`/api/ctd/cruises/get/en608]
 
