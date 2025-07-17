@@ -131,9 +131,11 @@ Nutrients, Cholorphyll, and HPLC data are available per cruise. Nutrient and Cho
 For example:
 
 > [`url_prefix`/api/nut/en644.csv]    (/api/nut/{cruise_name})
+
 > [`url_prefix`/api/nut/all]          (/api/nut/all)
 
 > [`url_prefix`/api/chl/en644.csv]    (/api/chl/{cruise_name})
+
 > [`url_prefix`/api/chl/all]          (/api/chl/all)
 
 > [`url_prefix`/api/hplc/en617.csv]   (/api/hplc/{cruise_name})
