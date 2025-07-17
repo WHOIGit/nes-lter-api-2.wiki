@@ -100,7 +100,7 @@ Station metadata briefly describes each station along with pertinent information
 
 Note that some stations have moved their locations during the life time of the project.
 
-Add a Nearest Station using the following URL specifying the lat, lon, and timestamp
+Add a Nearest Station using the following URL specifying the lat, lon, and timestamp. 
 ** This POST endpoint can only be called from your code and not the browser address bar.
 
 > [`url_prefix`/api/stations/add_nearest] **
