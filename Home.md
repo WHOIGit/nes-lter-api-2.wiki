@@ -101,9 +101,10 @@ Station metadata briefly describes each station along with pertinent information
 Note that some stations have moved their locations during the life time of the project.
 
 Add a Nearest Station using the following URL specifying the lat, lon, and timestamp. 
-** This POST endpoint can only be called from your code and not the browser address bar.
 
 > [`url_prefix`/api/stations/add_nearest] **
+
+** This POST endpoint can only be called from your code and not the browser address bar.
 
 ### Event log URLs
 
@@ -113,10 +114,11 @@ For example:
 
 > [`url_prefix`/api/events/get/en627]
 
-Search the event log for a cruise containing one or more of the following: instrument, action, station, cast, comment.
-** This POST endpoint can only be called from your code and not the browser address bar.
+Search the event log for a cruise containing one or more of the following: instrument, action, station, cast, comment:
 
 > [`url_prefix`/api/events/filter/en627/] **
+
+** This POST endpoint can only be called from your code and not the browser address bar.
 
 Get a history of manual changes made to the event log (/api/events/history/{cruise_name}):
 
