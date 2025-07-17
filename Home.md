@@ -22,7 +22,7 @@ Several data types are currently provided per cruise:<br>
 
 In addition to fetching the data directly into your code, you can access the URL with your browser and download the data. The downloaded file will have a filename that distinguishes it from other similar files.
 
-There are NinjaAPI interactive API documents which contains all the working URLs that can be run from your browser. To access the interactive API docs, type `url_prefix`/api/docs# in your browser address bar.
+The NinjaAPI is web-based UI for interacting with your API endpoints. It allows you to test GET and POST requests directly from the browser. The NinjaAPI interactive API document contains all the working URLs for the API. To access the interactive API docs, type `url_prefix`/api/docs# in your browser address bar.
 
 When you request data from a URL, there are two reasons why you might get a 404 "not found" response. One is if your URL is not correctly formatted according to the REST URL syntax; the other is that the requested data are not available.
 
