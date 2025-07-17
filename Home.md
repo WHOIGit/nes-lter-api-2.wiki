@@ -94,12 +94,14 @@ Searches 1-minute Underway data and returns a list of cruises having Underway da
 
 ### Station metadata URL pattern
 
-Station metadata briefly describes each station along with pertinent information like lat/lon. Use the following URL pattern (/api/stations/file):
+Station metadata briefly describes each station along with pertinent information like lat/lon.  Use the following URL pattern (/api/stations/file):
 
-> [`url_prefix`/api/stations/file]
+> [`url_prefix`/api/stations/file] *
+
+Note that some stations have moved their locations during the life time of the project.
 
 Add a Nearest Station using the following URL specifying the lat, lon, and timestamp
-This POST endpoint can only be called from your code and not the browser address bar.
+* This POST endpoint can only be called from your code and not the browser address bar.
 
 > [`url_prefix`/api/stations/add_nearest]
 
@@ -109,10 +111,10 @@ Event logs are available per-cruise. The event logs are corrected to align with 
 
 For example:
 
-> [`url_prefix`/api/events/get/en627]
+> [`url_prefix`/api/events/get/en627] *
 
 Search the event log for a cruise containing one or more of the following: instrument, action, station, cast, comment.
-This POST endpoint can only be called from your code and not the browser address bar.
+* This POST endpoint can only be called from your code and not the browser address bar.
 
 > [`url_prefix`/api/events/filter/en627/]
 
@@ -122,7 +124,7 @@ Get a history of manual changes made to the event log (/api/events/history/{crui
 
 ### Nutrients, Chlorophyll, and HPLC URLs
 
-Nutrients, Cholorphyll, and HPLC data is available per cruise. Nutrient and Cholorphyll data is available for all cruises.
+Nutrients, Cholorphyll, and HPLC data are available per cruise. Nutrient and Cholorphyll data have a single endpoint available to access all the available cruise data in a single file.
 
 For example:
 
@@ -142,7 +144,7 @@ If the URL pattern is incorrect or no data is available, the server will respond
 
 ### MATLAB
 
-To read data from one of these URLs from MATLAB, use the following two lines of code.
+To read data from one of these URLs from MATLAB, use the following two lines of code. The timeout of 30 seconds can be changed to according to your requirements.
 
 ```matlab
 myreadtable = @(filename)readtable(filename,'Delimiter',',');
