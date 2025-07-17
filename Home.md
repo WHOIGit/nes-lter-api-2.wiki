@@ -126,7 +126,7 @@ Get a history of manual changes made to the event log (/api/events/history/{crui
 
 ### Nutrients, Chlorophyll, and HPLC URLs
 
-Nutrients, Cholorphyll, and HPLC data are available per cruise. Nutrient and Cholorphyll data have a single endpoint available to access all the available cruise data in a single file.
+Nutrients, Cholorphyll, and HPLC data are available per cruise. Nutrient and Cholorphyll data have a single "all" endpoint available to access all the available cruise data in a single file.
 
 For example:
 
