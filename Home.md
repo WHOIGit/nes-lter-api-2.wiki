@@ -103,7 +103,7 @@ Note that some stations have moved their locations during the life time of the p
 Add a Nearest Station using the following URL specifying the lat, lon, and timestamp
 * This POST endpoint can only be called from your code and not the browser address bar.
 
-> [`url_prefix`/api/stations/add_nearest]
+> [`url_prefix`/api/stations/add_nearest] *
 
 ### Event log URLs
 
