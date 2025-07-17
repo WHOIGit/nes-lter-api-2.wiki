@@ -111,12 +111,12 @@ Event logs are available per-cruise. The event logs are corrected to align with 
 
 For example:
 
-> [`url_prefix`/api/events/get/en627] **
+> [`url_prefix`/api/events/get/en627]
 
 Search the event log for a cruise containing one or more of the following: instrument, action, station, cast, comment.
 ** This POST endpoint can only be called from your code and not the browser address bar.
 
-> [`url_prefix`/api/events/filter/en627/]
+> [`url_prefix`/api/events/filter/en627/] **
 
 Get a history of manual changes made to the event log (/api/events/history/{cruise_name}):
 
