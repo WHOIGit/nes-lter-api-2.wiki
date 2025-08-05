@@ -78,6 +78,10 @@ CTD profiles for each cast for a specific Cruise are available(/api/ctd/niskins/
 
 > [`url_prefix`/api/ctd/cast/get/en617/12]
 
+Display Cruise Track on a geographic map. The Cruise Track is shown along with selectable Cast locations for the Cruise. Click on the Cast icons to display the Cast details and view the CTD Profile plot graph.
+
+> [`url_prefix`/api/cruise/ar70b/track]
+
 ### Underway URL pattern
 
 Underway 1-minute data is provided per-cruise (/api/underway/get/{cruise_name}):
