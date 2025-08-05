@@ -82,6 +82,9 @@ Display Cruise Track on a geographic map. The Cruise Track is shown along with s
 
 > [`url_prefix`/api/cruise/ar70b/track]
 
+<img width="702" height="358" alt="image" src="https://github.com/user-attachments/assets/c6d7dbc8-ea26-465a-becb-03e00cc6dc04" />
+
+
 ### Underway URL pattern
 
 Underway 1-minute data is provided per-cruise (/api/underway/get/{cruise_name}):
