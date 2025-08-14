@@ -97,7 +97,7 @@ Returns column headers for the Underway 1-minute data above (/api/underway/get_c
 
 Searches 1-minute Underway data and returns a list of cruises having Underway data between a start and end date (/api/underway/find/{start_timestamp}/{end_timestamp})
 
-> [`url_prefix`/api/underway/find/{2021-10-07}/{2022-10-07}]
+> [`url_prefix`/api/underway/find/2021-10-07/2022-10-07]
 
 ### Station metadata URL pattern
 
