@@ -30,9 +30,9 @@ You can view the README for each data type to learn more about what data are ava
 
 ## URL syntax
 
-URLs begin with a standard URL prefix followed by a data type indicator followed by the cruise ID followed by the cast number (/api/ctd/cast/get/{cruise_name}/{cast_number}). For example, to fetch CTD cast 8 from en608, use the following URL:
+URLs begin with a standard URL prefix followed by a data type indicator followed by the cruise ID followed by the cast number (/api/ctd/cast/{cruise_name}/{cast_number}). For example, to fetch CTD cast 8 from en608, use the following URL:
 
-> [`url_prefix`/api/ctd/cast/get/en608/8]
+> [`url_prefix`/api/ctd/cast/en608/8]
 
 Example URLs for all data types are given below.
 
@@ -40,19 +40,19 @@ Example URLs for all data types are given below.
 
 Provides a list of Vessels
 
-> [`url_prefix`/api/ctd/vessels/get/all]
+> [`url_prefix`/api/ctd/vessels/all]
 
 Provides data specific to an individual Vessel such as designation and name (/api/ctd/vessels/get/{vessel_name}):
 
-> [`url_prefix`/api/ctd/vessels/get/endeavor]
+> [`url_prefix`/api/ctd/vessels/endeavor]
 
 Provides a list of Cruises
 
-> [`url_prefix`/api/ctd/cruises/get/all]
+> [`url_prefix`/api/ctd/cruises/all]
 
-Provides data specific to an individual Cruise such as Cruise name, Vessel name and Cruise start and end dates (/api/ctd/cruises/get/{cruise_name}).
+Provides data specific to an individual Cruise such as Cruise name, Vessel name and Cruise start and end dates (/api/ctd/cruises/{cruise_name}).
 
-> [`url_prefix`/api/ctd/cruises/get/en608]
+> [`url_prefix`/api/ctd/cruises/en608]
 
 ### CTD URLs
 
@@ -70,13 +70,13 @@ CTD bottle summary data provides a concise summary of when and where each bottle
 
 > [`url_prefix`/api/ctd/bottle_summary/en608]
 
-A list of CTD cast numbers for Cruise en617 (/api/ctd/casts/get/{cruise_name}):
+A list of CTD cast numbers for Cruise en617 (/api/ctd/casts/{cruise_name}):
 
-> [`url_prefix`/api/ctd/casts/get/en617]
+> [`url_prefix`/api/ctd/casts/en617]
 
-CTD profiles for each cast for a specific Cruise are available(/api/ctd/niskins/get/all/{cruise_name}/{cast_number}):
+CTD profiles for each cast for a specific Cruise are available(/api/ctd/niskins/all/{cruise_name}/{cast_number}):
 
-> [`url_prefix`/api/ctd/cast/get/en617/12]
+> [`url_prefix`/api/ctd/cast/en617/12]
 
 Display Cruise Track on a geographic map. The Cruise Track is shown along with selectable Cast locations for the Cruise. Click on the Cast icons to display the Cast details and view the CTD Profile plot graph.
 
@@ -87,9 +87,9 @@ Display Cruise Track on a geographic map. The Cruise Track is shown along with s
 
 ### Underway URL pattern
 
-Underway 1-minute data is provided per-cruise (/api/underway/get/{cruise_name}):
+Underway 1-minute data is provided per-cruise (/api/underway/{cruise_name}):
 
-> [`url_prefix`/api/underway/get/ar31a]
+> [`url_prefix`/api/underway/ar31a]
 
 Returns column headers for the Underway 1-minute data above (/api/underway/get_column_headers/{cruise_name})
 
@@ -115,11 +115,11 @@ Add a Nearest Station using the following URL specifying the lat, lon, and times
 
 ### Event log URLs
 
-Event logs are available per-cruise. The event logs are corrected to align with the other products, including correction of timestamps and positions (/api/events/get/{cruise_name}).
+Event logs are available per-cruise. The event logs are corrected to align with the other products, including correction of timestamps and positions (/api/events/{cruise_name}).
 
 For example:
 
-> [`url_prefix`/api/events/get/en627]
+> [`url_prefix`/api/events/en627]
 
 Search the event log for a cruise containing one or more of the following: instrument, action, station, cast, comment:
 
@@ -160,7 +160,7 @@ To read data from one of these URLs from MATLAB, use the following two lines of 
 ```matlab
 myreadtable = @(filename)readtable(filename,'Delimiter',',');
 options = weboptions('ContentType', 'table', 'Timeout', 30,'ContentReader',myreadtable);
-mytable = webread(`url_prefix`/api/ctd/cast/get/en608/7', options);
+mytable = webread(`url_prefix`/api/ctd/cast/en608/7', options);
 ```
 
 The result is a MATLAB [table](https://www.mathworks.com/help/matlab/tables.html).
@@ -174,7 +174,7 @@ Use [Pandas](https://pandas.pydata.org/) [`read_csv`](https://pandas.pydata.org/
 ```python
 import pandas as pd
 
-pd.read_csv(`url_prefix`api/ctd/cast/get/en608/7')
+pd.read_csv(`url_prefix`api/ctd/cast/en608/7')
 ```
 
 ### R
@@ -182,7 +182,7 @@ pd.read_csv(`url_prefix`api/ctd/cast/get/en608/7')
 In R, use `read.csv`:
 
 ```R
-read.csv(`url_prefix`/api/ctd/cast/get/en608/7')
+read.csv(`url_prefix`/api/ctd/cast/en608/7')
 ```
 
 ### Julia
@@ -194,7 +194,7 @@ using HTTP
 using CSV
 using DataFrames
 
-DataFrame!(CSV.File(HTTP.get(`url_prefix`/api/ctd/cast/get/en608/7').body))
+DataFrame!(CSV.File(HTTP.get(`url_prefix`/api/ctd/cast/en608/7').body))
 ```
 
 ## Parsing dates and times
@@ -246,8 +246,8 @@ REST endpoints respond with JSON if no extension is specified or if the extensio
 
 Some JSON-only endpoints are/will be included. For example this endpoint returns a list of CTD cast numbers for en608:
 
-> [`url_prefix`/api/ctd/casts/get/en608]
+> [`url_prefix`/api/ctd/casts/en608]
 
 And this endpoint returns a list of cruises:
 
-> [`url_prefix`/api/ctd/cruises/get/en608]
+> [`url_prefix`/api/ctd/cruises/en608]
