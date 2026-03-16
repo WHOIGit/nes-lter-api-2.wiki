@@ -155,7 +155,7 @@ If the URL pattern is incorrect or no data is available, the server will respond
 
 ### MATLAB
 
-To read data from one of these URLs from MATLAB, use the following two lines of code. The timeout of 30 seconds can be changed to according to your requirements.
+To read data from one of these URLs from MATLAB, use the following line of code:
 
 ```matlab
 mytable = readtable(`url_prefix` api/ctd/cast/en608/7', 'delimiter', ',');
