@@ -158,14 +158,10 @@ If the URL pattern is incorrect or no data is available, the server will respond
 To read data from one of these URLs from MATLAB, use the following two lines of code. The timeout of 30 seconds can be changed to according to your requirements.
 
 ```matlab
-myreadtable = @(filename)readtable(filename,'Delimiter',',');
-options = weboptions('ContentType', 'table', 'Timeout', 30,'ContentReader',myreadtable);
-mytable = webread(`url_prefix`/api/ctd/cast/en608/7', options);
+mytable = readtable(`url_prefix` api/ctd/cast/en608/7', 'delimiter', ',');
 ```
 
 The result is a MATLAB [table](https://www.mathworks.com/help/matlab/tables.html).
-
-> Note that MATLAB's default timeout is 5s and sometimes the API does not return quickly enough, hence the `Timeout` setting in `weboptions`.
 
 ### Python
 
