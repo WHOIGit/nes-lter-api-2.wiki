@@ -50,6 +50,7 @@ Provides data specific to an individual Vessel such as designation and name (/ap
 Provides a list of Cruises
 
 > [`url_prefix`/api/ctd/cruises/all]
+> [`url_prefix`/api/ctd/cruises/all.csv]
 
 Provides data specific to an individual Cruise such as Cruise name, Vessel name and Cruise start and end dates (/api/ctd/cruises/{cruise_name}).
 
@@ -57,27 +58,27 @@ Provides data specific to an individual Cruise such as Cruise name, Vessel name 
 
 ### CTD URLs
 
-CTD metadata provides a list of casts for a given cruise along with metadata about each cast (e.g., time, lat/lon, nearest station)(/api/ctd/metadata/{cruise_name}). For example:
+CTD metadata provides a list of casts for a given cruise along with metadata about each cast (e.g., time, lat/lon, nearest station)(/api/ctd/metadata/{cruise_name}.csv). For example:
 
->[`url_prefix`/api/ctd/metadata/en608]
+>[`url_prefix`/api/ctd/metadata/en608.csv]
 
-CTD bottle data provides a list of niskins along with data from the CTD as it has been provided by the SeaBird CTD processing software (/api/ctd/bottles/{cruise_name}). For example:
+CTD bottle data provides a list of niskins along with data from the CTD as it has been provided by the SeaBird CTD processing software (/api/ctd/bottles/{cruise_name}.csv). For example:
 
-> [`url_prefix`/api/ctd/bottles/en608]
+> [`url_prefix`/api/ctd/bottles/en608.csv]
 
 Please note that column headers for CTD bottle data and profiles are described in the SeaBird Data Processing Software Manual, Appendix VI: Output Variable Names, e.g., pp. 161 - 174 [at this link](https://drive.google.com/file/d/1xoKIx9YGnGYJffILWn078hu1BKL6pBpc/view?usp=sharing).
 
-CTD bottle summary data provides a concise summary of when and where each bottle was fired (/api/ctd/bottle_summary/{cruise_name}). For example:
+CTD bottle summary data provides a concise summary of when and where each bottle was fired (/api/ctd/bottle_summary/{cruise_name}.csv). For example:
 
-> [`url_prefix`/api/ctd/bottle_summary/en608]
+> [`url_prefix`/api/ctd/bottle_summary/en608.csv]
 
-A list of CTD cast numbers for Cruise en617 (/api/ctd/casts/{cruise_name}):
+A list of CTD cast numbers for Cruise en617 (/api/ctd/casts/{cruise_name}.csv):
 
-> [`url_prefix`/api/ctd/casts/en617]
+> [`url_prefix`/api/ctd/casts/en617.csv]
 
-CTD profiles for each cast for a specific Cruise are available(/api/ctd/niskins/all/{cruise_name}/{cast_number}):
+CTD profiles for each cast for a specific Cruise are available(/api/ctd/niskins/all/{cruise_name}/{cast_number}.csv):
 
-> [`url_prefix`/api/ctd/cast/en617/12]
+> [`url_prefix`/api/ctd/cast/en617/12.csv]
 
 Display Cruise Track on a geographic map. The Cruise Track is shown along with selectable Cast locations for the Cruise. Click on the Cast icons to display the Cast details and view the CTD Profile plot graph.
 
@@ -88,9 +89,9 @@ Display Cruise Track on a geographic map. The Cruise Track is shown along with s
 
 ### Underway URL pattern
 
-Underway 1-minute data is provided per-cruise (/api/underway/{cruise_name}):
+Underway 1-minute data is provided per-cruise (/api/underway/{cruise_name}.csv):
 
-> [`url_prefix`/api/underway/ar31a]
+> [`url_prefix`/api/underway/ar31a.csv]
 
 Returns column headers for the Underway 1-minute data above (/api/underway/get_column_headers/{cruise_name})
 
@@ -102,9 +103,9 @@ Searches 1-minute Underway data and returns a list of cruises having Underway da
 
 ### Station metadata URL pattern
 
-Station metadata briefly describes each station along with pertinent information like lat/lon.  Use the following URL pattern (/api/stations/file):
+Station metadata briefly describes each station along with pertinent information like lat/lon.  Use the following URL pattern (/api/stations/file.csv):
 
-> [`url_prefix`/api/stations/file]
+> [`url_prefix`/api/stations/file.csv]
 
 Note that some stations have moved their locations during the life time of the project.
 
@@ -116,11 +117,11 @@ Add a Nearest Station using the following URL specifying the lat, lon, and times
 
 ### Event log URLs
 
-Event logs are available per-cruise. The event logs are corrected to align with the other products, including correction of timestamps and positions (/api/events/{cruise_name}).
+Event logs are available per-cruise. The event logs are corrected to align with the other products, including correction of timestamps and positions (/api/events/{cruise_name}.csv).
 
 For example:
 
-> [`url_prefix`/api/events/en627]
+> [`url_prefix`/api/events/en627.csv]
 
 Search the event log for a cruise containing one or more of the following: instrument, action, station, cast, comment:
 
@@ -138,15 +139,15 @@ Nutrients, Cholorphyll, and HPLC data are available per cruise. Nutrient and Cho
 
 For example:
 
-> [`url_prefix`/api/nut/en644.csv]    (/api/nut/{cruise_name})
+> [`url_prefix`/api/nut/en644.csv]    (/api/nut/{cruise_name}.csv)
 
-> [`url_prefix`/api/nut/all]          (/api/nut/all)
+> [`url_prefix`/api/nut/all.csv]          (/api/nut/all.csv)
 
-> [`url_prefix`/api/chl/en644.csv]    (/api/chl/{cruise_name})
+> [`url_prefix`/api/chl/en644.csv]    (/api/chl/{cruise_name}.csv)
 
-> [`url_prefix`/api/chl/all]          (/api/chl/all)
+> [`url_prefix`/api/chl/all.csv]          (/api/chl/all.csv)
 
-> [`url_prefix`/api/hplc/en617.csv]   (/api/hplc/{cruise_name})
+> [`url_prefix`/api/hplc/en617.csv]   (/api/hplc/{cruise_name}.csv)
 
 ## Code snippets
 
@@ -159,7 +160,7 @@ If the URL pattern is incorrect or no data is available, the server will respond
 To read data from one of these URLs from MATLAB, use the following line of code:
 
 ```matlab
-mytable = readtable(`url_prefix` api/ctd/cast/en608/7', 'delimiter', ',');
+mytable = readtable(`url_prefix` api/ctd/cast/en608/7.csv', 'delimiter', ',');
 ```
 
 The result is a MATLAB [table](https://www.mathworks.com/help/matlab/tables.html).
@@ -171,7 +172,7 @@ Use [Pandas](https://pandas.pydata.org/) [`read_csv`](https://pandas.pydata.org/
 ```python
 import pandas as pd
 
-pd.read_csv(`url_prefix`api/ctd/cast/en608/7')
+pd.read_csv(`url_prefix`api/ctd/cast/en608/7.csv')
 ```
 
 ### R
@@ -179,7 +180,7 @@ pd.read_csv(`url_prefix`api/ctd/cast/en608/7')
 In R, use `read.csv`:
 
 ```R
-read.csv(`url_prefix`/api/ctd/cast/en608/7')
+read.csv(`url_prefix`/api/ctd/cast/en608/7.csv')
 ```
 
 ### Julia
@@ -191,7 +192,7 @@ using HTTP
 using CSV
 using DataFrames
 
-DataFrame!(CSV.File(HTTP.get(`url_prefix`/api/ctd/cast/en608/7').body))
+DataFrame!(CSV.File(HTTP.get(`url_prefix`/api/ctd/cast/en608/7.csv').body))
 ```
 
 ## Parsing dates and times
