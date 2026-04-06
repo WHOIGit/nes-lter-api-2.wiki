@@ -32,7 +32,7 @@ You can view the README for each data type to learn more about what data are ava
 
 URLs begin with a standard URL prefix followed by a data type indicator followed by the cruise ID followed by the cast number (/api/ctd/cast/{cruise_name}/{cast_number}). For example, to fetch CTD cast 8 from en608, use the following URL:
 
-> [`url_prefix`/api/ctd/cast/en608/8]
+> [`url_prefix`/api/ctd/cast/en608/8.csv]
 
 Example URLs for all data types are given below.
 
@@ -41,6 +41,7 @@ Example URLs for all data types are given below.
 Provides a list of Vessels
 
 > [`url_prefix`/api/ctd/vessels/all]
+> [`url_prefix`/api/ctd/vessels/all.csv]
 
 Provides data specific to an individual Vessel such as designation and name (/api/ctd/vessels/get/{vessel_name}):
 
